@@ -11,12 +11,11 @@ import Foundation
 /// The various intent color a badge may have.
 public enum BadgeIntent: CaseIterable {
     case accent
-    case basic
     case alert
     case danger
     case info
-    case neutral
     case main
+    case neutral
     case support
     case success
 
