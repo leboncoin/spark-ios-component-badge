@@ -30,10 +30,10 @@ final class BadgeGetIntentColorsUseCaseDeprecatedTests: XCTestCase {
                 expectedTextToken: mockedExpectedColors.accent.onAccent
             ),
             .init(
-                givenIntent: .basic,
-                expectedBackgroundToken: mockedExpectedColors.basic.basic,
+                givenIntent: .support,
+                expectedBackgroundToken: mockedExpectedColors.support.support,
                 expectedBorderToken: mockedExpectedSurfaceColor,
-                expectedTextToken: mockedExpectedColors.basic.onBasic
+                expectedTextToken: mockedExpectedColors.support.onSupport
             ),
             .init(
                 givenIntent: .alert,
